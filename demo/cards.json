@@ -1,0 +1,99 @@
+{
+  "box": {
+    "name": "Grandma's Michigan recipe box",
+    "dedication": "Five cards from a Michigan kitchen, around 1950. The scans are real (Wikimedia Commons, CC BY-SA 4.0); the family and their memories are made up for this demo."
+  },
+  "cards": [
+    {
+      "file": "apple-cake",
+      "back": "apple-cake-back",
+      "title": "Apple Cake",
+      "written_by": "M. Wittmann",
+      "written_when": "around 1950",
+      "tags": [
+        "cake",
+        "apples",
+        "baking"
+      ],
+      "ingredients": "1 1/2 c flour\n1 T baking powder\n1/4 lb butter\n2/3 c sugar\n1/2 lemon rind\n3 eggs, separated\n1/4 c milk\nApple slices\nGlaze: sugar, 1 t vanilla, water",
+      "steps": "Sift the flour and baking powder together.\nCream the butter, sugar, lemon rind and egg yolks.\nAdd the flour and the milk alternately. Fold in the beaten egg whites.\nPlace apple slices on top. Bake 45 minutes in a 350 degree oven.\nGlaze with sugar, 1 t vanilla and a little water.",
+      "story": "Front and back of one card: the method runs over onto the back.",
+      "memories": [
+        {
+          "as": "keeper",
+          "body": "The back of this card is where the glaze is. I missed it for years and served it plain."
+        }
+      ]
+    },
+    {
+      "file": "lemon-sponge",
+      "back": "lemon-sponge-back",
+      "title": "Lemon Sponge Cake",
+      "written_by": "Typed card",
+      "written_when": "around 1950",
+      "tags": [
+        "cake",
+        "lemon",
+        "pudding cake"
+      ],
+      "ingredients": "2 t butter\n1 c sugar\n3 eggs, separated\n1/4 c flour\nPinch salt\nRind of 1 lemon\n5 T fresh lemon juice\n1 1/2 c milk",
+      "steps": "Cream the butter and sugar. Add the 3 egg yolks, flour, salt, lemon rind and juice, and 1/2 c milk.\nBeat the whites until peaks form. Add the rest of the milk and fold into the batter.\nPut in a well greased 1 1/2 to 2 qt baking dish, set it in shallow water and bake in a 350 degree oven for 30 to 40 minutes.",
+      "story": "",
+      "memories": [
+        {
+          "as": "cousin",
+          "body": "It separates while it bakes: sponge on top, lemon custard underneath. Serve it warm."
+        }
+      ]
+    },
+    {
+      "file": "orange-cake",
+      "title": "Orange Cake",
+      "written_by": "Handwritten card",
+      "written_when": "around 1950",
+      "tags": [
+        "cake",
+        "orange",
+        "raisins"
+      ],
+      "ingredients": "1 cup white sugar\n1/2 cup Crisco (some butter?)\n2 eggs\n1/2 cup sour cream\nJuice of one small California orange (wash well)\nThe orange, ground with 1 cup raisins\n2 cups pastry flour (after sifting)\n1 level teasp soda\nSalt\nVanilla",
+      "steps": "Bake in an angel food cake tin, greased well and lightly floured.\n400 degrees for 40 minutes.",
+      "story": "Note the question mark after \"some butter\": even the writer was not sure.",
+      "memories": []
+    },
+    {
+      "file": "pound-cake",
+      "title": "Pound Cake",
+      "written_by": "B. Tate",
+      "written_when": "around 1950",
+      "tags": [
+        "cake",
+        "pineapple"
+      ],
+      "ingredients": "1 lb pure butter\n1 lb XXX (powdered) sugar\n6 large eggs, 3 at a time\n? c flour (the amount has faded off the card)\n1/3 c pineapple juice",
+      "steps": "Mix in the order given, except when adding the flour: add 1 cup, mix well, then the juice and mix well, then the remaining flour.\nGrease 1 tube pan or 2 loaf pans, sprinkle with flour and shake out the loose flour.\nPlace the cake in a preheated 350 degree oven and bake for 1 hour.",
+      "story": "",
+      "memories": [
+        {
+          "as": "cousin",
+          "body": "The flour amount has faded. Does anyone have another copy of this card?"
+        }
+      ]
+    },
+    {
+      "file": "gingerbread",
+      "title": "Spicy Gingerbread",
+      "written_by": "Shirley G.",
+      "written_when": "around 1950",
+      "tags": [
+        "gingerbread",
+        "spice",
+        "molasses"
+      ],
+      "ingredients": "2 eggs\n3/4 c brown sugar\n3/4 c molasses\n3/4 c melted shortening\n2 1/2 c flour\n1/2 t cloves\n1/2 t baking powder\n2 t soda\n2 t ginger\n1 1/2 t cinnamon\n1/2 t nutmeg\n1 c boiling water",
+      "steps": "Add the beaten eggs to the sugar, molasses and shortening.\nAdd the dry ingredients. Add the hot water.\nBake in a moderate oven.",
+      "story": "\"Moderate oven\" is about 350 degrees.",
+      "memories": []
+    }
+  ]
+}
